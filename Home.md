@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 Leptospirosis is an infectious disease caused by the bacteria Leptospira that can spread from
 animal to humans, which are mainly transmitted through contact from environments
 contaminated by infected rodents, livestock, or pets. Leptospirosis is currently a growing public
@@ -7,7 +7,7 @@ deaths.
 Environmental factors such as heavy rainfall and flooding along with poor waste management
 increases the risk of transmission as the bacteria spreads more rapidly.
 
-Aim & Objective
+# Aim & Objective
 The aim of this project is to simulate the spread of leptospirosis and study how interactions
 between humans and rats influence the disease transmission.
 The following objectives are to be met in this project:
